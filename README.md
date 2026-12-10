@@ -45,14 +45,12 @@ Here is a selection of projects I've built or am currently developing:
 - **Real-Time Crypto Arbitrage Engine:** A low-memory, asynchronous framework for screening, recording, and modeling cryptocurrency data. It manages high-level trade chain representations and features an active arbitrage engine.
 
 ### 🔐 Systems & Security
-- **Remote Orchestration & Automation Engine:** A dynamic and secure system for controlling secondary computers. Features include encapsulated shared memory, parallel/sequential command execution, memory manipulation, and remote shell execution.
 - **Browser Forensics Library:** A Python library for securely extracting, decrypting, and collecting sensitive local database data from all major web browsers across Windows, Linux, and macOS.
 - **Autonomous Infectious EXE:** A command-line tool for programmatically binding multiple files into a single executable that can run custom commands, and embed itself in other executable files.
 
 ### 🤖 AI, Vision & Math
 - **Texas-Hold'em Probability Engine:** A full game framework featuring a highly efficient math engine to compute outcomes and success probabilities at any stage. Includes computer vision for card detection and seamless web API integration.
 - **ALPR System:** Automatic License Plate Recognition and extraction powered by Machine Learning.
-- **3D Photogrammetry Wrapper:** A Python wrapper for AliceVision's Meshroom that automates the generation of 3D models from 2D source images.
 
 ### 🛠️ Utilities & Frameworks
 - **Python Video Editor:** A fully functional video and audio editing framework allowing for programmatic loading, cutting, merging, replacing, and saving of media files.
