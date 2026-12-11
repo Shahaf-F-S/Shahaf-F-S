@@ -35,7 +35,6 @@ I have taught and/or currently teach a variety of advanced topics, including:
 - **Machine Learning:** TensorFlow <img src="https://github.com/get-icon/geticon/raw/master/icons/tensorflow.svg" width="21px"> | Keras <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Keras_logo.svg/500px-Keras_logo.svg.png" width="21px"> | PyTorch <img src="https://github.com/get-icon/geticon/raw/master/icons/pytorch.svg" width="21px"> | Scikit-Learn <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/1280px-Scikit_learn_logo_small.svg.png" height="21px">
 - **Networking:** FastAPI <img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" width="21px"> | Uvicorn | Socket | HTMX | Scapy | WireShark
 - **Finance & Crypto:** yfinance | TA-Lib | pandas-ta | ccxt
-- **GUI Development:** Flutter/Flet
 
 ## 🚀 Featured Projects
 
