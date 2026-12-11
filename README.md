@@ -2,10 +2,11 @@
 
 **Software Developer | Educator | Musician | Academic**
 
-I am a passionate software developer, an academic, a teacher, and a pianist. I instruct students in Computer Science, Software Engineering, Cyber Security, and AI. 
-I am currently studying Molecular Biology alongside Data Science and AI at university.
+I am a passionate software developer, academic, teacher, and pianist. 
+For my day job, I mentor and instruct students in Computer Science, Software Engineering, Cyber Security, and AI. 
+I am currently studying Molecular Biology & Bioinformatics alongside Data Science and AI at university.
 
-> **Fun Fact:** In my native language, my name means *Seagull* 🪽. It’s a known first name where I live, and I love the connection to the sea and sky!
+> **Fun Fact:** In Hebrew, my name means *Seagull* 🪽. It’s a known first name in Israel, bringing together the sea and sky!
 
 ---
 
@@ -13,8 +14,8 @@ I am currently studying Molecular Biology alongside Data Science and AI at unive
 I am constantly exploring new domains, but I am most deeply interested in:
 - **AI & Optimization:** Dynamic Learning Systems, Machine Learning, Deep Learning, Genetic Algorithms, Optimization Theory.
 - **Finance & Quant:** Quantitative Programming and High-Frequency trading systems based on Data and Statistics.
-- **Cyber Security:** Networking, Cryptography, remote Telemetry, device forensics, and data security.
-- **Bio-Chemistry & Quantum Physics**
+- **Cyber Security:** Networking & Cyber Attacks, Cryptography & Data Security, Remote Telemetry.
+- **Bioinformatics & Quantum Physics**: Bio-Chemistry and Molecular Biology, The physics and chemistry of life and cognition, Quantum Computers.
 ---
 
 ## 📚 What I Teach
