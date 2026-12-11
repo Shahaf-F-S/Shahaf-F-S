@@ -44,13 +44,10 @@ Here is a selection of projects I've built or am currently developing:
 - **High-Frequency ML-based Price direction Prediction:** a real-time framework for producing and running Crypto price direction classification units, as well as serving and recording this data efficiently.
 - **Real-Time Crypto Arbitrage Engine:** A low-memory, asynchronous framework for screening, recording, and modeling cryptocurrency data. It manages high-level trade chain representations and features an active arbitrage engine.
 
+### 🤖 AI, Vision & Math
+- **AI X-Ray Hidden Passenger Detector:** A full AI pipeline for training models to detect hidden passengers in 3D meshes constructed from different X-ray and camera views of a vehicle, based on realistic physics simulations for generating samples with (model & material) accurate vehicles and passengers.
+- **ALPR System:** Automatic License Plate Recognition and extraction powered by Machine Learning.
+  
 ### 🔐 Systems & Security
 - **Browser Forensics Library:** A Python library for securely extracting, decrypting, and collecting sensitive local database data from all major web browsers across Windows, Linux, and macOS.
 - **Autonomous Infectious EXE:** A command-line tool for programmatically binding multiple files into a single executable that can run custom commands, and embed itself in other executable files.
-
-### 🤖 AI, Vision & Math
-- **Texas-Hold'em Probability Engine:** A full game framework featuring a highly efficient math engine to compute outcomes and success probabilities at any stage. Includes computer vision for card detection and seamless web API integration.
-- **ALPR System:** Automatic License Plate Recognition and extraction powered by Machine Learning.
-
-### 🛠️ Utilities & Frameworks
-- **Python Video Editor:** A fully functional video and audio editing framework allowing for programmatic loading, cutting, merging, replacing, and saving of media files.
