@@ -8,7 +8,8 @@ I am currently studying Molecular Biology & Bioinformatics alongside Data Scienc
 
 > **Fun Fact:** In Hebrew, my name means *Seagull* 🪽. It’s a known first name in Israel, bringing together the sea and sky!
 
----
+
+
 
 ## 🔭 Fields of Interest
 I am constantly exploring new domains, but I am most deeply interested in:
@@ -16,7 +17,8 @@ I am constantly exploring new domains, but I am most deeply interested in:
 - **Finance & Quant:** Quantitative Programming and High-Frequency trading systems based on Data and Statistics.
 - **Cyber Security:** Networking & Cyber Attacks, Cryptography & Data Security, Remote Telemetry.
 - **Bioinformatics & Quantum Physics**: Bio-Chemistry and Molecular Biology, The physics and chemistry of life and cognition, Quantum Computers.
----
+
+
 
 ## 📚 What I Teach
 I have taught and/or currently teach a variety of advanced topics, including:
@@ -26,7 +28,8 @@ I have taught and/or currently teach a variety of advanced topics, including:
 - **Security & Systems:** Networking, Cyber-Security, Cryptography <img src="https://cdn-icons-png.flaticon.com/512/10435/10435231.png" alt="Networking" width="21px" height="21px">
 - **AI & Hardware:** Deep Learning/Neural Networks <img src="https://cdn-icons-png.flaticon.com/512/2103/2103787.png" alt="DL" width="21px" height="21px"> | Control Systems & Robotics <img src="https://www.protolabs.com/media/ht5byogn/robotics-icon.png" alt="Robotics" width="21px" height="21px"> | Numerical Systems & Electronics <img src="https://cdn0.iconfinder.com/data/icons/engineering-3/64/electronics-512.png" alt="Electronics" width="21px" height="21px">
 
----
+
+
 
 ## 🛠️ Tech Stack & Tools
 
@@ -35,6 +38,7 @@ I have taught and/or currently teach a variety of advanced topics, including:
 - **Machine Learning:** TensorFlow <img src="https://github.com/get-icon/geticon/raw/master/icons/tensorflow.svg" width="21px"> | Keras <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Keras_logo.svg/500px-Keras_logo.svg.png" width="21px"> | PyTorch <img src="https://github.com/get-icon/geticon/raw/master/icons/pytorch.svg" width="21px"> | Scikit-Learn <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/1280px-Scikit_learn_logo_small.svg.png" height="21px">
 - **Networking:** FastAPI <img src="https://cdn.worldvectorlogo.com/logos/fastapi.svg" width="21px"> | Uvicorn | Socket | HTMX | Scapy | WireShark
 - **Finance & Crypto:** yfinance | TA-Lib | pandas-ta | ccxt
+
 
 ## 🚀 Featured Projects
 
